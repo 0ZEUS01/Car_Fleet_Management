@@ -19,7 +19,7 @@ import okhttp3.RequestBody;
 import okhttp3.Response;
 
 public class RequestSender {
-    private static String static_api_ip = "http://sbapi.ddns.net:8082";
+    private static String static_api_ip = "http://10.0.2.2:8082";
 
     public void sendPostRequest(final String API_ENDPOINT, final JSONObject jsonObject, final RequestCallback callback) {
         ExecutorService executor = Executors.newSingleThreadExecutor();

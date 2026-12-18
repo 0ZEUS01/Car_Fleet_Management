@@ -5,9 +5,9 @@ import java.sql.DriverManager;
 import java.sql.SQLException;
 
 public class ConnectDB {
-	private static final String URL = "jdbc:sqlserver://localhost;databaseName=Car_Fleet;sslProtocol=TLSv1.2;encrypt=false";
-    private static final String USERNAME = "Hakkou2001";
-    private static final String PASSWORD = "Hakkou2001";
+	private static final String URL = System.getenv("SPRING_DATASOURCE_URL");
+    private static final String USERNAME = System.getenv("SPRING_DATASOURCE_USERNAME");
+    private static final String PASSWORD = System.getenv("SPRING_DATASOURCE_PASSWORD");
     
     private Connection connection;
 
